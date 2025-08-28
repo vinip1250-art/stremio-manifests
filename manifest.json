@@ -1,0 +1,19 @@
+{
+  "id": "io.strem.aiostreams",
+  "version": "1.0.0",
+  "name": "AIO Debrid's",
+  "description": "Um addon para o Stremio que agrega conteúdo de torrents.",
+  "resources": [
+    "stream"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [],
+  "baseUrl": "https://mediaflow-proxy-bwxp.onrender.com",
+  "behaviorHints": {
+    "addon_version": "1.0.0",
+    "addon_api_key": "NRLFTG5B6TXG6O6T5HJJQLZRHKL2J5KC2LFZIN3LZA6INY3NPKXQ"
+  }
+}
